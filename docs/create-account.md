@@ -22,6 +22,10 @@ Please complete these steps to sign up for AnVIL. This should take less than 15 
 
 If you have questions or issues registering for an AnVIL account, please post or browse [help.anvilproject.org](http://help.anvilproject.org).
 
+::: {.notice}
+**Recommended**: Join the [AnVIL mailing list](https://lists.anvilproject.org/lists/anvil-mailing-list.lists.anvilproject.org/) to hear about service updates, such as changes to data access procedures, and to receive announcements about events like the AnVIL Community Conference.
+:::
+
 
 ## FAQs {-}
 
