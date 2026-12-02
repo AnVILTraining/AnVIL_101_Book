@@ -97,7 +97,7 @@ ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDB
 
 When you first open a Workspace, you will land on the Dashboard. The Dashboard contains a quick summary of useful information about the Workspace:
 
-- **ABOUT THE WORKSPACE**: Similar to a README file, this is a place where you can record any useful information about the workspace, either notes to yourself (in a private Workspace) or information for collaborators (in a shared Workspace).
+- **ABOUT THE WORKSPACE**: Similar to a README file, this is a place where you can record any useful information about the Workspace, either notes to yourself (in a private Workspace) or information for collaborators (in a shared Workspace).
 - **WORKSPACE INFORMATION**: Here you can see what permissions you have in the Workspace. 
   - **Reader** means you can open the Workspace and see everything, but can’t do any computations or make any edits.
   - **Writer** means you can run computations, which will charge costs to the Workspace’s Billing Project. Writers can also make edits to the Workspace, such as uploading, modifying, and deleting files.
@@ -113,7 +113,7 @@ This can be useful if you need to access or transfer data to or from your Worksp
 
 - What is the Google Bucket Name for your cloned Workspace?
 
-  - <details> <summary>Hint </summary> Look under CLOUD INFORMATION </details>
+  - <details> <summary>Hint </summary> Look under CLOUD INFORMATION for the Bucket Name. It should look something like this: `fc-8c4a998b-0e6f-4750-b6de-c2d8a2da9d90` </details>
 
 - Make an edit to your Workspace description.
 
@@ -133,37 +133,38 @@ ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDB
 
 **TABLES**
 
-This is where you will usually view and manage the majority of your data. Data tables help you organize your data by creating structured collections of links to the files in Google Buckets.
+At the top of the left column, you can see the Data Tables. This is where you will usually view and manage the majority of your data. Data Tables help you organize your data by creating structured collections of links to the files in Google Buckets.
 
 ```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of a Terra Data Table.", fig.align="center"}
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h7654b6cf3b3cecb3_0_715#slide=id.h7654b6cf3b3cecb3_0_715" )
 ```
 
-Often, a data table will be organized with one row per sample. The columns can contain text or numeric values (such as metadata about the sample), or can contain links to files (such as fastq or vcf files). In this example (not from the MAGE demo workspace), there is a `cram` file and a `counts.tsv` file for each sample.
+Often, a Data Table will be organized with one row per sample. The columns can contain text or numeric values (such as metadata about the sample), or can contain links to files (such as fastq or vcf files). In this example (not from the MAGE demo workspace), there is a `cram` file and a `counts.tsv` file for each sample.
 
-Data tables are designed to integrate cleanly with workflows, which can be configured to read data table columns as input, and write their results to new columns in the data table. This makes it easy to keep track of which downstream files were generated from which raw data files. For example, you could configure an alignment workflow to read the fastq files from one column and automatically generate a new column with links to the resulting bam files for each sample.
+Data Tables are designed to integrate cleanly with workflows, which can be configured to read Data Table columns as input, and write their results to new columns in the Data Table. This makes it easy to keep track of which downstream files were generated from which raw data files. For example, you could configure an alignment workflow to read the fastq files from one column and automatically generate a new column with links to the resulting bam files for each sample.
 
-For more information about working with data tables, see the Terra documentation on [Managing Data with Tables](https://support.terra.bio/hc/en-us/articles/360025758392-Managing-data-with-tables).
+For more information about working with Data Tables, see the Terra documentation on [Managing Data with Tables](https://support.terra.bio/hc/en-us/articles/360025758392-Managing-data-with-tables).
 
+
+**REFERENCE DATA**
 
 ```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of the MAGE Workspace Data tab. The Reference Table section is highlighted.", fig.align="center"}
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h7654b6cf3b3cecb3_0_737#slide=id.h7654b6cf3b3cecb3_0_737" )
 ```
 
-**REFERENCE DATA**
 
 This is a convenient place to import public reference data provided by Terra. The Broad Institute provides reference files for common organisms (including hg38 and T2T human, as well as a few model organisms). If these references are suitable for your research, using the data provided by the Broad Institute means you do not have to do any work to import them into Terra, and you do not have to pay storage costs for them. We have not imported any reference data into the MAGE demo Workspace.
 
 For more information, see the documentation on [Broad Public Reference Data](https://support.terra.bio/hc/en-us/articles/4403695390235-Broad-Public-Reference-Data).
 
 
+**OTHER DATA**
+
 ```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of the MAGE Workspace Data tab. The Other Data section is highlighted and Workspace data has been selected.", fig.align="center"}
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h7654b6cf3b3cecb3_0_744#slide=id.h7654b6cf3b3cecb3_0_744" )
 ```
 
-**OTHER DATA**
-
-Here you can store additional data and links to files that don’t fit nicely in your data tables. These could be computational tools (scripts, Docker images, config files, etc.) that you use across many samples. Or they could be reference genomes and associated files, if you’re bringing your own. Anything that you want to be easy to find but that doesn’t belong in your data tables can be placed here.
+Here you can store additional data and links to files that don’t fit nicely in your Data Tables. These could be computational tools (scripts, Docker images, config files, etc.) that you use across many samples. Or they could be reference genomes and associated files, if you’re bringing your own. Anything that you want to be easy to find but that doesn’t belong in your Data Tables can be placed here.
 
 In our demo MAGE workspace, we use Workspace Data to store a link to a start-up script for installing conda in a Jupyter cloud environment.
 
@@ -192,6 +193,7 @@ One important thing to know when cloning a Workspace, is that **the cloned copy 
 - If someone does not have at least "Reader" access to the original Workspace, they won’t be able to access the files, even if they have access to the clone.
 - If files are deleted in the original Workspace, they will no longer be available in the clone.
 
+If you want a separate copy of the files, you will need to explicitly copy them over to your Workspace (e.g. through the terminal, using `gcloud storage cp`).
 :::
 
 Files which are stored outside the current workspace are marked with a diamond-shaped information icon in data tables.
@@ -208,17 +210,17 @@ A useful pattern that takes advantage of this is to create a Workspace for stori
 
 **Try it yourself!**
 
-- Which files in the `MAGE` data table are in your Workspace’s bucket, and which of them are in the original Workspace?
+- Which files in the `MAGE` Data Table are in your Workspace’s bucket, and which of them are in the original Workspace?
 
   - <details> <summary>Answer </summary> All the files in this table belong to the original Workspace. They all have the diamond-shaped information icon next to them. </details>
 
 - What is the URI (including the Google bucket) of the file containing the MAGE sample metadata?
 
-  - <details> <summary>Hint </summary> Open the `MAGE` data table, then hover over the file name `sample.metadata.MAGE.v1.0.txt` and click “Copy to clipboard”. Paste this anywhere to see the URI. </details>
+  - <details> <summary>Hint </summary> Open the `MAGE` Data Table, then hover over the file name `sample.metadata.MAGE.v1.0.txt` and click "Copy to clipboard". Paste this anywhere to see the URI. </details>
 
 - Under Workspace Data, what is the command to download the startup script (`install-conda.sh`)?
 
-  - <details> <summary>Hint </summary> Open “Workspace Data”, then click on the filename (`install-conda.sh`). You should see a popup with information about the file, including an example command showing you how to download it from a terminal. </details>
+  - <details> <summary>Hint </summary> Open "Workspace Data", then click on the filename (`install-conda.sh`). You should see a popup with information about the file, including an example command showing you how to download it from a terminal. </details>
 
 :::
 
