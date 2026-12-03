@@ -139,9 +139,9 @@ At the top of the left column, you can see the Data Tables. This is where you wi
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h7654b6cf3b3cecb3_0_715#slide=id.h7654b6cf3b3cecb3_0_715" )
 ```
 
-Often, a Data Table will be organized with one row per sample. The columns can contain text or numeric values (such as metadata about the sample), or can contain links to files (such as fastq or vcf files). In this example (not from the MAGE demo workspace), there is a `cram` file and a `counts.tsv` file for each sample.
+Often, a Data Table will be organized with one row per sample. The columns can contain text or numeric values (such as metadata about the sample), or can contain links to files (such as fastq or vcf files). In this example (not from the MAGE demo workspace), there is a `cram` file and a `counts.tsv` file for each sample. These files don't live "in" the Data Table; they live in a Google bucket. The Data Table just links to the files, making it easier to find and organize them.
 
-Data Tables are designed to integrate cleanly with workflows, which can be configured to read Data Table columns as input, and write their results to new columns in the Data Table. This makes it easy to keep track of which downstream files were generated from which raw data files. For example, you could configure an alignment workflow to read the fastq files from one column and automatically generate a new column with links to the resulting bam files for each sample.
+Data Tables are designed to integrate cleanly with Workflows, which can be configured to read Data Table columns as input, and write their results to new columns in the Data Table. This makes it easy to keep track of which downstream files were generated from which raw data files. For example, you could configure an alignment workflow to read the fastq files from one column and automatically generate a new column with links to the resulting bam files for each sample.
 
 For more information about working with Data Tables, see the Terra documentation on [Managing Data with Tables](https://support.terra.bio/hc/en-us/articles/360025758392-Managing-data-with-tables).
 
@@ -175,7 +175,7 @@ In our demo MAGE workspace, we use Workspace Data to store a link to a start-up 
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h2fb84efbdc71517d_0_0#slide=id.h2fb84efbdc71517d_0_0" )
 ```
 
-Files from your Workspace are stored in Google buckets. You can find the exact location of a file that's listed in a Data Table by hovering over its name and clicking "Copy to clipboard". This will give you the "Uniform Resource Identifier", (URI) for the file (e.g. `gs://fc-8c4a998b-0e6f-4750-b6de-c2d8a2da9d90/expression.counts.csv`), which you can use to interact with it through the terminal, via the `gcloud` command-line tool. The first part of the URI indicates the Google bucket that it lives in (e.g. `fc-8c4a998b-0e6f-4750-b6de-c2d8a2da9d90`).
+Files from your Workspace are stored in Google buckets. You can find the exact location of a file that's listed in a Data Table by hovering over its name and clicking "Copy to clipboard". This will give you the "Uniform Resource Identifier", (URI) for the file (e.g. `gs://fc-8c4a998b-0e6f-4750-b6de-c2d8a2da9d90/expression.counts.csv`), which you can use to interact with it through the terminal via the `gcloud` command-line tool. The first part of the URI indicates the Google bucket that it lives in (e.g. `fc-8c4a998b-0e6f-4750-b6de-c2d8a2da9d90`).
 
 If you click on the filename, you will see a popup with more information about the file.
 
@@ -196,7 +196,7 @@ One important thing to know when cloning a Workspace, is that **the cloned copy 
 If you want a separate copy of the files, you will need to explicitly copy them over to your Workspace (e.g. through the terminal, using `gcloud storage cp`).
 :::
 
-Files which are stored outside the current workspace are marked with a diamond-shaped information icon in data tables.
+Files which are stored outside the current workspace are marked with a diamond-shaped information icon in Data Tables.
 
 ```{r, echo=FALSE, out.width="80%", fig.alt="Zoomed-in screenshot of a Terra Data Table with a column that contains links to files. The diamond-shaped info icon next to the first filename is highlighted.", fig.align="center"}
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h2fb84efbdc71517d_0_15#slide=id.h2fb84efbdc71517d_0_15" )
@@ -223,6 +223,19 @@ A useful pattern that takes advantage of this is to create a Workspace for stori
   - <details> <summary>Hint </summary> Open "Workspace Data", then click on the filename (`install-conda.sh`). You should see a popup with information about the file, including an example command showing you how to download it from a terminal. </details>
 
 :::
+
+
+### Analyses
+
+Next we have the **Analyses tab**, which gives you easy access to Jupyter Notebooks (`.ipynb`) and R Markdown (`.Rmd`) files.
+
+```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of the Analyses tab, which has links to Jupyter Notebook and R Markdown files.", fig.align="center"}
+ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h2ec0feb279b2b86_0_0#slide=id.h2ec0feb279b2b86_0_0" )
+```
+
+Similar to Data Tables, the files don’t "live" on this page; they live in your Google bucket, and this page just provides convenient links for easier access. Terra does some work behind the scenes to automate this for you – Notebook files that you create while working in Jupyter or RStudio will automatically show up on this page.
+
+We’ll come back to this page when we launch RStudio.
 
 
 
