@@ -37,7 +37,7 @@ After logging in to Terra, please navigate to https://anvil.terra.bio/#workspace
 
 ## Clone Workspace
 
-We have set up this Workspace so that everyone has "read" access, but only the AnVIL Training Team has permission to "write" or "compute". This means
+We have set up the MAGE demo Workspace so that everyone has "read" access, but only the AnVIL Training Team has permission to "write" or "compute". This means
 
 - ✅ You can see the files in this Workspace
 - ❌ You **cannot** edit the files or add more files
