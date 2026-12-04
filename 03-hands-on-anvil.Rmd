@@ -1,6 +1,6 @@
-# Hands-on Exercises
+# Hands-on: Terra Workspace
 
-In this chapter you will get some hands-on experience with AnVIL. You will first **clone a Terra Workspace**, creating your own space where you can organize data and carry out analyses. You will then **explore your Workspace**, learning where your data lives and how Terra is organized. Finally, you will learn how to **launch a cloud computing environment** (RStudio).
+In this chapter you will get some hands-on experience with AnVIL. You will first **clone a Terra Workspace**, creating your own space where you can organize data and carry out analyses. You will then **explore your Workspace**, learning where your data lives and how Terra is organized.
 
 ## Preparation
 
@@ -188,7 +188,7 @@ This popup includes a convenient command for copying the file out of the Google 
 
 :::{.warning}
 
-One important thing to know when cloning a Workspace, is that **the cloned copy of a Workspace does not automatically get its own copy of the files**. Instead, links in a clone’s data tables point back to the original Workspace. This is very useful for saving on storage costs, but can occasionally cause some confusion.
+One important thing to know when cloning a Workspace, is that **the cloned copy of a Workspace does not automatically get its own copy of the files**. Instead, links in a clone’s Data Tables point back to the original Workspace. This is very useful for saving on storage costs, but can occasionally cause some confusion.
 
 - If someone does not have at least "Reader" access to the original Workspace, they won’t be able to access the files, even if they have access to the clone.
 - If files are deleted in the original Workspace, they will no longer be available in the clone.
@@ -196,7 +196,7 @@ One important thing to know when cloning a Workspace, is that **the cloned copy 
 If you want a separate copy of the files, you will need to explicitly copy them over to your Workspace (e.g. through the terminal, using `gcloud storage cp`).
 :::
 
-Files which are stored outside the current workspace are marked with a diamond-shaped information icon in Data Tables.
+Files which are stored outside the current Workspace are marked with a diamond-shaped information icon in Data Tables.
 
 ```{r, echo=FALSE, out.width="80%", fig.alt="Zoomed-in screenshot of a Terra Data Table with a column that contains links to files. The diamond-shaped info icon next to the first filename is highlighted.", fig.align="center"}
 ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h2fb84efbdc71517d_0_15#slide=id.h2fb84efbdc71517d_0_15" )
@@ -204,7 +204,7 @@ ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDB
 
 
 
-A useful pattern that takes advantage of this is to create a Workspace for storing primary data, and to grant people read-only access to this Workspace. They can then clone the Workspace to carry out their analyses, without incurring any storage fees for that data. This protects the primary data from being accidentally overwritten, and also prevents it from getting cluttered with intermediate results and other analysis artifacts.
+A useful pattern that takes advantage of this is to create a Workspace for storing primary data, and then carry out analyses in clones of this Workspace. People can be given read-only access to the primary Workspace, and can create clones without incurring storage fees for the primary data. This pattern helps protect the primary data from being accidentally overwritten, and also prevents it from getting cluttered with intermediate results and other analysis artifacts.
 
 :::{.reflection}
 
@@ -255,7 +255,9 @@ Workflows are beyond the scope of AnVIL 101, but here are some resources for lea
 - [Terra documentation on Workflows](https://support.terra.bio/hc/en-us/sections/360004147011)
 
 
+## Conclusion
 
+Now that you've gotten oriented in your Terra Workspace, it's time to start computing! In the next chapter, you will launch an RStudio cloud environment.
 
 
 
