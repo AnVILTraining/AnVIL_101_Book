@@ -238,6 +238,24 @@ Similar to Data Tables, the files don’t "live" on this page; they live in your
 We’ll come back to this page when we launch RStudio.
 
 
+### Workflows
+
+Finally, we have the **Workflows tab**, along with the **Submission History tab**. Together these two tabs are where you manage batch workflows.
+
+```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of the Workflows tab. No Workflows have been added to this Workspace.", fig.align="center"}
+ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h2ec0feb279b2b86_0_6#slide=id.h2ec0feb279b2b86_0_6" )
+```
+
+- In the **Workflows tab**, you can import new Workflows (e.g. from Dockstore) and configure and launch Workflow runs.
+- In the **Submission History tab** you can check the status of running or completed Workflows, and can find detailed information and logs.
+
+Workflows are beyond the scope of AnVIL 101, but here are some resources for learning more:
+
+- [AnVIL tutorial on WDL Workflows](https://jhudatascience.org/AnVIL_Book_WDL/index.html)
+- [Terra documentation on Workflows](https://support.terra.bio/hc/en-us/sections/360004147011)
+
+
+
 
 
 
