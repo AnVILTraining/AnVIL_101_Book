@@ -121,7 +121,7 @@ Finally, let's look at how you compute on AnVIL. There are two major components 
 
 ### Terra
 
-Terra is where you will spend the majority of your time on AnVIL, analyzing your data. In the next chapter, you will work through a hands-on activity in Terra, where you will start up your own cloud environment. For now, watch this video tour of Terra to help you get oriented and see what it's like to work on AnVIL.
+Terra is where you will spend the majority of your time on AnVIL, analyzing your data. In the next couple of chapters, you will work through some hands-on activities in Terra, where you will set up a Workspace of your own and start up a cloud environment. For now, watch this video tour of Terra to help you get oriented and see what it's like to work on AnVIL.
 
 (This video is a recording from our live AnVIL 101 workshop. It should automatically jump to touring a Terra Workspace, but in case it doesn't, the relevant segment runs from 37:15-51:45)
 
