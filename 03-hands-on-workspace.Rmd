@@ -84,6 +84,11 @@ Congratulations! You are now the **owner** of a shiny new Workspace. Since you a
 - ✅ Launch interactive computing environments and compute jobs (funded by the Billing Project that you selected when you cloned the Workspace)
 - ✅ Share your private copy of the Workspace with other AnVIL users, and control the permissions they have in your Workspace (by default, you and whoever owns the Billing Project are the only ones with access).
 
+:::{.notice}
+If you're attending a live Workshop, now would be a good time to [launch RStudio](#rstudio), so that the environment can start provisioning while you explore your Workspace. This will give you more time with your cloud environment before the workshop ends.
+
+If you're working through the material on your own, it's fine to wait until you get to the Rstudio chapter. RStudio generally takes < 5 minutes to launch with its default settings.
+:::
 
 ## Explore Workspace
 
