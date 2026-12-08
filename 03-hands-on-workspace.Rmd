@@ -87,7 +87,7 @@ Congratulations! You are now the **owner** of a shiny new Workspace. Since you a
 :::{.notice}
 If you're attending a live Workshop, now would be a good time to [launch RStudio](#rstudio), so that the environment can start provisioning while you explore your Workspace. This will give you more time with your cloud environment before the workshop ends.
 
-If you're working through the material on your own, it's fine to wait until you get to the Rstudio chapter. RStudio generally takes < 5 minutes to launch with its default settings.
+If you're working through the material on your own, it's fine to wait until you get to the RStudio chapter. RStudio generally takes < 5 minutes to launch with its default settings.
 :::
 
 ## Explore Workspace

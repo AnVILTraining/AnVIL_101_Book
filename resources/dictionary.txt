@@ -5,6 +5,7 @@ AnVIL's
 AnVILGCP
 anvilproject
 AnVILWorkflow
+bam
 BiocManager
 Bioconductor
 bioinformatics
@@ -19,6 +20,8 @@ CCDG
 CMG
 CoFests
 colData
+conda
+config
 CoV
 CSER
 customizability
@@ -35,6 +38,7 @@ Dockstore
 dockstore
 dropdown
 eMERGE
+fastq
 FedRAMP
 GATK
 GDSCN
@@ -45,6 +49,7 @@ Gmail
 gmail
 GREGoR
 GTEx
+hg
 HPRC
 IFGC
 impactful
@@ -77,6 +82,7 @@ programmatically
 px
 REDCap
 reproducibility
+README
 Rmd
 roadmap
 RStudio
@@ -89,6 +95,8 @@ terra
 timeframe
 Toolshed
 underserved
+URI
+vcf
 walkthrough
 walkthroughs
 WDL
