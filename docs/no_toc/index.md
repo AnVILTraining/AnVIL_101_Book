@@ -1,6 +1,6 @@
 ---
 title: "AnVIL 101"
-date: "December 08, 2026"
+date: "December 15, 2026"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: book.bib
