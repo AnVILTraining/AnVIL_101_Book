@@ -38,7 +38,7 @@ ottrpal::borrow_chapter(
 This process takes a few minutes – usually <5 minutes if you use the RStudio or Jupyter images provided by Terra, or ~10 minutes for Galaxy. Custom images can take longer, depending on how long it takes to install the tools. Behind the scenes, Terra is:
 
 1. Requesting the necessary compute resources from Google Cloud Platform (e.g. CPUs/GPUs, RAM, hard drive space)
-2. Installing and configuring the tools you selected (RStudio, Jupyter or Galaxy).
+2. Installing and configuring the tools you selected (RStudio, Jupyter or Galaxy)
 
 The preconfigured RStudio environments provided by Terra come with some useful tools, including Bioconductor. You can install additional tools and packages using a [custom startup script](https://support.terra.bio/hc/en-us/articles/360058193872-Preconfigure-a-Cloud-Environment-with-a-startup-script) (easy), or by creating your own [Docker image compatible with Terra](https://support.terra.bio/hc/en-us/articles/360037143432-Docker-tutorial-Custom-Cloud-Environments-for-Jupyter-Notebooks) (harder).
 
@@ -47,7 +47,7 @@ The preconfigured RStudio environments provided by Terra come with some useful t
 
 If you’re attending a live Workshop, you can go back to the [Explore Terra Workspace](#explore-workspace) while you wait.
 
-If you’re working have already completed *Explore Terra Workspace*, you can check out some of the resources listed above for more in-depth documentation about working with cloud environments on Terra.
+If you have already completed *Explore Terra Workspace*, you can check out some of the resources listed above for more in-depth documentation about working with cloud environments on Terra.
 
 :::
 
