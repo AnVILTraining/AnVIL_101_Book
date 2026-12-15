@@ -69,3 +69,30 @@ When working in RStudio, there are two ways to copy files from your Workspace to
 In today’s exercise, you will use the `AnVILGCP` package to transfer MAGE data files to your persistent disk.
 
 
+::: {.borrowed_chunk}
+
+1. In the file browser in RStudio, click on `PCA.Rmd`. This file contains all the code we’ll be using for this exercise.
+1. Uncomment the first line of the first code block (`# BiocManager::install( "AnVILGCP" )`) by deleting the `#`. Then click the play button for the code block to run the code.
+    a. This will install the `AnVILGCP` package, and load it into your R environment.
+    a. After that package has successfully installed, comment the line back out (add back the `#`) so that you don’t reinstall the package every time you run the Notebook.
+1. Run the next codeblock to import a Data Table.
+    a. `mage <- avtable( "MAGE" )` imports the Data Table named “MAGE” from the current Workspace into your R environment as a dataframe named `mage`.
+    a. `mage` prints out the contents of the Data Table.
+1. Run the next codeblock to transfer two files from the GCP bucket to your persistent disk.
+    a. `gcloud_storage( paste( "cp", mage[1,2], "." ) )` copies the file listed in row 1, column 2 of the `mage` dataframe to the current directory of your persistent disk.
+    a. `gcloud_storage( paste( "cp", mage[2,2], "." ) )` likewise copies the file from row 2, column 2.
+    a. There are more sophisticated ways we could use to select which files to copy, but this will suffice for today’s exercise. You can read the [AnVILGCP documentation] for more details on how to work with `AnVILGCP`.
+1. The remaining codeblocks use the MAGE data to create a PCA plot. Go ahead and run these codeblocks to make sure you were able to successfully transfer the data to your persistent disk. You should not need to edit any of these codeblocks, just make sure to run them in order.
+    a. If you have any trouble, ask for help! Talk to your instructor/TAs in a live workshop, or post on [help.anvilproject.org](http://help.anvilproject.org) if you’re working through the material on your own.
+
+:::
+
+:::{.warning}
+
+Two important things to know about your persistent disk:
+
+1. **It is completely private to you** and cannot be shared. Any files you wish to share must be transferred off of the persistent disk (e.g. to the Workspace bucket).
+1. **It is not backed up**. Persistent disks are usually pretty stable, but they are not backed up and are not suitable for long-term storage. Any files you wish to preserve long-term should be transferred to the Workspace bucket.
+
+:::
+
