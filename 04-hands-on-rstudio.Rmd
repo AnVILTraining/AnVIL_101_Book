@@ -2,4 +2,50 @@
 
 In this chapter, you will learn how to work with RStudio cloud computing environments on AnVIL. You will **launch an RStudio cloud environment** and learn how to **access files in cloud environments**. You will also learn how to **pause or delete your cloud environment** to reduce costs, and how to **monitor your existing cloud environments**.
 
-Coming Soon!
+
+## Preparation
+
+:::{.warning}
+
+This chapter assumes you have already cloned the MAGE demo Workspace. If you have not done so, follow the instructions in [Hands-on: Terra Workspace](#workspace) to get your Workspace set up. You cannot run RStudio on AnVIL without a Workspace.
+
+:::
+
+
+## Launch RStudio
+
+First we need to create a new cloud environment. From your cloned copy of the `demos-explore-mage` Workspace:
+
+:::{.borrowed_chunk}
+```{r, echo = FALSE, results='asis'}
+AnVIL_module_settings <- list(
+  include_cost_warning = FALSE,
+  include_permission_note = FALSE,
+  include_open_workspace = FALSE
+)
+
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_launch.Rmd",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+:::
+
+When you create a cloud environment, Terra will:
+
+1. Request the necessary compute resources from Google Cloud Platform (e.g. CPUs/GPUs, RAM, hard drive space)
+2. install and configure the tools you selected (RStudio, Jupyter or Galaxy).
+
+  - The preconfigured RStudio environments provided by Terra include some useful tools, including Bioconductor
+  - You can install additional tools and packages using a [custom startup script](https://support.terra.bio/hc/en-us/articles/360058193872-Preconfigure-a-Cloud-Environment-with-a-startup-script) (easy), or by creating your own [Docker image compatible with Terra](https://support.terra.bio/hc/en-us/articles/360037143432-Docker-tutorial-Custom-Cloud-Environments-for-Jupyter-Notebooks) (harder).
+
+This process takes a few minutes – usually <5 minutes if you use the RStudio or Jupyter images provided by Terra, or ~10 minutes for Galaxy. Custom images can take longer, depending on how long it takes to install the tools.
+
+:::{.notice}
+
+If you’re attending a live Workshop, you can go back to the [Explore Terra Workspace](#explore-workspace) while you wait.
+
+If you’re working have already completed *Explore Terra Workspace*, you can check out some of the resources listed above for more in-depth documentation about working with cloud environments on Terra.
+
+:::
+
