@@ -63,7 +63,7 @@ Terra does not automatically copy the data from your Workspace to your cloud env
 When working in RStudio, there are two ways to copy files from your Workspace to your persistent disk:
 
 1. Use the [`AnVILGCP`](https://bioconductor.org/packages/AnVILGCP) R package. This package is maintained by the AnVIL team, and provides commands for interacting with Terra Workspaces.
-  a. The commands for working with Terra Data Tables can be especially useful. For example, you could filter your samples based on some field(s) in a Data Table, and then copy the data files for just this subset of samples to your persistent disk for further analysis.
+    a. The commands for working with Terra Data Tables can be especially useful. For example, you could filter your samples based on some field(s) in a Data Table, and then copy the data files for just this subset of samples to your persistent disk for further analysis.
 2. Use the `gcloud storage` command line interface in the Terminal. This works fine for moving files around, but is not aware of Terra-specific features, such as Data Tables. `gcloud storage` only sees the bucket, not the rest of your Workspace.
 
 In today’s exercise, you will use the `AnVILGCP` package to transfer MAGE data files to your persistent disk.
