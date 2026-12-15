@@ -4,7 +4,8 @@ repo: https://github.com/AnVILTraining/AnVIL_101_Book/
 rmd_files: ["index.Rmd",
             "01-what-is-anvil.Rmd",
             "02-tour-of-anvil.Rmd",
-            "03-hands-on-anvil.Rmd",
+            "03-hands-on-workspace.Rmd",
+            "04-hands-on-rstudio.Rmd",
             "Appendix.Rmd",
             "create-account.Rmd",
             "About.Rmd"]
