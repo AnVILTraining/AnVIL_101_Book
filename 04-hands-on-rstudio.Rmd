@@ -114,8 +114,17 @@ Additionally, unlike files in Data Tables, when you clone a Workspace, **your cl
 
 ## Shutdown RStudio
 
-When you’re done working in RStudio, it’s important to shut it down so that you don’t continue accruing costs.
+When you’re done working in RStudio, it’s important to **shut it down so that you don’t continue accruing costs**. The following section walks you through pausing and deleting your RStudio environment.
 
+:::{.warning}
+
+If you are attending AnVIL101 workshop, **please [Delete RStudio](#delete_rstudio) when you are done exploring your cloud environment**.
+
+If you did not get a chance to finish the exercises, you may [Pause RStudio](#pause_rstudio) and resume them on your own later. We generally leave the workshop Billing Project active for a couple of days to give attendees a chance to finish up anything that they didn’t get to during the workshop. After a couple of days, we will close out the Billing Project and your Workspace and cloud environment will no longer be available. To continue working at that point, you will need your own Billing Project.
+
+:::
+
+### Pausing vs. Deleting
 
 ```{r, echo = FALSE, results='asis'}
 AnVIL_module_settings <- list(include_pd_details = TRUE)
@@ -124,3 +133,27 @@ ottrpal::borrow_chapter(
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
+
+### Pause RStudio {#pause_rstudio}
+
+:::{.borrowed_chunk}
+```{r, echo = FALSE, results='asis'}
+AnVIL_module_settings <- list(include_pd_details = TRUE)
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_pause.Rmd",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+:::
+
+### Delete RStudio {#delete_rstudio}
+
+:::{.borrowed_chunk}
+```{r, echo = FALSE, results='asis'}
+AnVIL_module_settings <- list(include_pd_details = TRUE)
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_delete.Rmd",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+:::
