@@ -1,4 +1,4 @@
-# Hands-on: Terra Workspace
+# Hands-on: Terra Workspace {#workspace}
 
 In this chapter you will get some hands-on experience with AnVIL. You will first **clone a Terra Workspace**, creating your own space where you can organize data and carry out analyses. You will then **explore your Workspace**, learning where your data lives and how Terra is organized.
 
@@ -84,7 +84,7 @@ If you're attending a live Workshop, now would be a good time to [launch RStudio
 If you're working through the material on your own, it's fine to wait until you get to the RStudio chapter. RStudio generally takes < 5 minutes to launch with its default settings.
 :::
 
-## Explore Workspace
+## Explore Workspace {#explore-workspace}
 
 Terra Workspaces are the fundamental place for organizing your research on AnVIL Let’s take a few minutes to look around the Workspace and get familiar with how things are organized.
 

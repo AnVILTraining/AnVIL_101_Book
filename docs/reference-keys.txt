@@ -14,7 +14,7 @@ compute-dockstore-and-terra
 terra
 dockstore
 wrap-up
-hands-on-terra-workspace
+workspace
 preparation
 mage-dataset
 clone-workspace
@@ -26,4 +26,12 @@ analyses
 workflows
 conclusion
 rstudio
+preparation-1
+launch-rstudio
+manage-data-with-anvilgcp
+managing-notebooks
+shutdown-rstudio
+pausing-vs.-deleting
+pause_rstudio
+delete_rstudio
 create-account
