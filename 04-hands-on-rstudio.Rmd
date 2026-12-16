@@ -64,7 +64,7 @@ When working in RStudio, there are two ways to copy files from your Workspace to
 
 1. Use the [`AnVILGCP`](https://bioconductor.org/packages/AnVILGCP) R package. This package is maintained by the AnVIL team, and provides commands for interacting with Terra Workspaces.
     a. The commands for working with Terra Data Tables can be especially useful. For example, you could filter your samples based on some field(s) in a Data Table, and then copy the data files for just this subset of samples to your persistent disk for further analysis.
-2. Use the `gcloud storage` command line interface in the Terminal. This works fine for moving files around, but is not aware of Terra-specific features, such as Data Tables. `gcloud storage` only sees the bucket, not the rest of your Workspace.
+2. Use the `gcloud storage` command-line interface in the Terminal. This works fine for moving files around, but is not aware of Terra-specific features, such as Data Tables. `gcloud storage` only sees the bucket, not the rest of your Workspace.
 
 In today’s exercise, you will use the `AnVILGCP` package to transfer MAGE data files to your persistent disk.
 
@@ -96,3 +96,13 @@ Two important things to know about your persistent disk:
 
 :::
 
+
+## Managing Notebooks
+
+One thing to be aware of when working with .Rmd files is that Notebooks (`.Rmd` or `.ipnyb` files) get special treatment in Terra:
+
+When you create a Notebook file on your cloud environment persistent disk, Terra (1) **automatically backs it up to your Workspace storage bucket**, and (2) **creates a link to it in the Analysis Tab** of your Workspace. This prevents Notebooks from being lost when a persistent disk is deleted, and helps facilitate collaboration within a Workspace. Because persistent disks are private, collaborators cannot see any work you’re doing within RStudio. Automatically copying your Notebooks to the bucket ensures other Workspace members always see the most up-to-date versions of any Notebook-based analyses.
+
+Terra also **protects Notebooks from conflicting edits, by “locking” Notebook files when they are in use**. If one member of the Workspace is editing a Notebook file, other members cannot edit the file until the first member is done with it.
+
+Additionally, unlike files in Data Tables, when you clone a Workspace, **your cloned Workspace gets a private copy of any Notebook files**. This means you can freely edit the Notebooks in your copy of the Workspace without affecting the Notebooks in the original Workspace.
