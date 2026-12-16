@@ -99,9 +99,13 @@ Two important things to know about your persistent disk:
 
 ## Managing Notebooks
 
-One thing to be aware of when working with .Rmd files is that Notebooks (`.Rmd` or `.ipnyb` files) get special treatment in Terra:
+One thing to be aware of when working with `.Rmd` files is that Notebooks (`.Rmd` or `.ipnyb` files) get special treatment in Terra.
 
-When you create a Notebook file on your cloud environment persistent disk, Terra (1) **automatically backs it up to your Workspace storage bucket**, and (2) **creates a link to it in the Analysis Tab** of your Workspace. This prevents Notebooks from being lost when a persistent disk is deleted, and helps facilitate collaboration within a Workspace. Because persistent disks are private, collaborators cannot see any work you’re doing within RStudio. Automatically copying your Notebooks to the bucket ensures other Workspace members always see the most up-to-date versions of any Notebook-based analyses.
+When you create a Notebook file on your RStudio persistent disk, Terra (1) **automatically backs it up to your Workspace storage bucket**, and (2) **creates a link to it in the Analysis Tab** of your Workspace. This prevents Notebooks from being lost when a persistent disk is deleted, and helps facilitate collaboration within a Workspace. Because persistent disks are private, collaborators cannot see any work you’re doing within RStudio. Automatically copying your Notebooks to the bucket ensures other Workspace members always see the most up-to-date versions of any Notebook-based analyses. When you create a new RStudio environment, `.Rmd` files are automatically copied from the bucket to your persistent disk.
+
+```{r, echo=FALSE, out.width="80%", fig.alt="Screenshot of the Terra Workspace Analyses tab. The PCA.Rmd file is highlighted.", fig.align="center"}
+ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDBvj_1d0USMnhaB3jiavWTLQDhgRuw/edit?slide=id.h3034fc2deba2decc_0_0#slide=id.h3034fc2deba2decc_0_0" )
+```
 
 Terra also **protects Notebooks from conflicting edits, by “locking” Notebook files when they are in use**. If one member of the Workspace is editing a Notebook file, other members cannot edit the file until the first member is done with it.
 
