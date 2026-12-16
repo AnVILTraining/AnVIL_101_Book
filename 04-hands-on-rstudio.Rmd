@@ -110,3 +110,17 @@ ottrpal::include_slide( "https://docs.google.com/presentation/d/1vJebvBQH_U80gDB
 Terra also **protects Notebooks from conflicting edits, by “locking” Notebook files when they are in use**. If one member of the Workspace is editing a Notebook file, other members cannot edit the file until the first member is done with it.
 
 Additionally, unlike files in Data Tables, when you clone a Workspace, **your cloned Workspace gets a private copy of any Notebook files**. This means you can freely edit the Notebooks in your copy of the Workspace without affecting the Notebooks in the original Workspace.
+
+
+## Shutdown RStudio
+
+When you’re done working in RStudio, it’s important to shut it down so that you don’t continue accruing costs.
+
+
+```{r, echo = FALSE, results='asis'}
+AnVIL_module_settings <- list(include_pd_details = TRUE)
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
